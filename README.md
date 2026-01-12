@@ -1,13 +1,12 @@
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=4DF700&width=435&lines=certified+incompetent+programmer;Naix" />
-  </a>
-</p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4DF700&center=true&vCenter=true&width=435&height=60&lines=certified+incompetent+programmer;Naix" alt="Typing SVG" /></a>
+
+
+<h2 align="center">Vibe coding security expert 🥀🥀🥀</h2>
 
 <p align="center">
-  <b>Vibe coding security expert 🥀🥀🥀</b><br/>
   <b>trust me bro</b>
 </p>
+
 
 <p align="center">
   <b>Developer from Russia</b><br/>
