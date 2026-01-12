@@ -1,5 +1,8 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4DF700&center=true&vCenter=true&width=435&height=60&lines=certified+incompetent+programmer;Naix" alt="Typing SVG" /></a>
-
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4DF700&center=true&vCenter=true&width=435&height=60&lines=certified+incompetent+programmer;Naix](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4DF700&center=true&vCenter=true&width=435&height=60&lines=certified+incompetent+programmer;Naix)"
+  </a>
+</p>
 
 <h2 align="center">Vibe coding security expert 🥀🥀🥀</h2>
 
